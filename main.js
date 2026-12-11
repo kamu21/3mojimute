@@ -995,7 +995,7 @@ function gamestart() {
     showQuestion()
 }
 
-// 【JavaScript】配列の要素をランダムに表示する(ブックマーク)を応用して追加
+//配列の要素をランダムに表示
 function shuffle(array) {
     for(let i = (question.length - 1); i > 0; i--) {
         const j = Math.floor(Math.random() * (i - 1));
